@@ -1,0 +1,23 @@
+# Secrets
+.env
+backend/.env
+
+# RAG vector index (rebuild with `python ingest.py`)
+chroma_db/
+backend/chroma_db/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node / Vite
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/

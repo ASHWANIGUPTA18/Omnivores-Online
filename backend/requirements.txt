@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+openai
+langchain
+langchain-openai
+python-dotenv
+chromadb
+pypdf
+python-multipart
